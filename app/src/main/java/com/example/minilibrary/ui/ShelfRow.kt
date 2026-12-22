@@ -22,7 +22,6 @@ import androidx.compose.ui.unit.dp
 import com.example.minilibrary.data.Book
 import com.example.minilibrary.data.Shelf
 import sh.calvin.reorderable.ReorderableItem
-import sh.calvin.reorderable.longPressDraggableHandle
 import sh.calvin.reorderable.rememberReorderableLazyListState
 
 @Composable
